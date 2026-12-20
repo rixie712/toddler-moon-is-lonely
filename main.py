@@ -1,4 +1,4 @@
-"""Toddler negotiation entry, first draft after team review.
+"""Toddler negotiation entry, revised after team review.
 
 Nemotron flagged the toddler bounty as the best ratio today (fewest
 submissions, ten paid places) and Gemini gave the moon its feelings;
